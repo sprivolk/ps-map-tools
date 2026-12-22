@@ -7,7 +7,7 @@
       "id": "ps_map_tools",
       "name": "PlaceholderShooter map tools",
       "tagline": "Make PlaceholderShooter maps in Blender, as in Hammer",
-      "version": "0.9.11",
+      "version": "0.9.12",
       "type": "add-on",
       "maintainer": "sprivolk",
       "license": [
@@ -24,9 +24,9 @@
         "Modeling",
         "Import-Export"
       ],
-      "archive_url": "./ps_map_tools-0.9.11.zip",
-      "archive_size": 10028170,
-      "archive_hash": "sha256:27e9eda558aee3594bf16bb8462e018ddb5503263789ebd7f83505ece341f93f"
+      "archive_url": "./ps_map_tools-0.9.12.zip",
+      "archive_size": 10035819,
+      "archive_hash": "sha256:833ef44af85797108f4981629f034e68301b67a795f7921a90777db28626aa24"
     }
   ]
 }
