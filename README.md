@@ -99,6 +99,9 @@ every face turned only to the outside (the back of the edge walls, the ground pa
 out, along with faces no player has in front of them (Play → *Leave out faces nobody sees*; mark a face *Always draw*
 to keep it). Walls, Nodraw brushes and player clips close the map (a clip is seen through: what is behind it outside the map
 shows the sky); details and glass do not.
+**Models** too, with Play → Export settings → *Leave out models' faces nobody sees* (off by default): at a bake, the triangles
+of models no player and no free camera sees go (their shadows stay). The rays run on the phone when it bakes, else on the
+computer's graphics card: seconds to a couple of minutes.
 A map not closed **leaks**: **Check the map** draws a red line from a spawn to where the air gets out; until it is
 closed, the outside stays. It also says where players get to the very edge of the map, or on top of an edge wall.
 Faces not drawn (Nodraw, left out) still stop the baked light.
